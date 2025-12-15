@@ -1,0 +1,67 @@
+############################
+# OS / Editor junk
+############################
+.DS_Store
+Thumbs.db
+.Rhistory
+.RData
+.vscode/
+.idea/
+
+############################
+# Julia
+############################
+*.ji
+*.so
+*.dylib
+*.dll
+*.exe
+*.log
+
+# Julia environments (optional)
+# Uncomment if you do NOT want to track env files
+# Project.toml
+# Manifest.toml
+
+############################
+# Pumas / Bioequivalence outputs
+############################
+*.csv
+*.tsv
+*.rds
+*.jld2
+*.h5
+
+############################
+# Figures (keep PNGs, ignore temp formats)
+############################
+*.pdf~
+*.tmp
+*.bak
+
+############################
+# Temporary / cache folders
+############################
+__pycache__/
+.cache/
+tmp/
+temp/
+
+############################
+# Large binary or regenerated files
+############################
+*.zip
+*.tar.gz
+*.7z
+
+############################
+# Logs
+############################
+*.out
+*.err
+
+############################
+# Optional: ignore generated reports if desired
+# (comment out if you WANT them tracked)
+############################
+# outputs/
