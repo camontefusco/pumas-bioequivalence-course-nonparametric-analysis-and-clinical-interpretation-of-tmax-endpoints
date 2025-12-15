@@ -79,9 +79,6 @@ Data were loaded from **PharmaDatasets.jl**.
 
 ## 📈 Figures
 
-All generated plots are available in:
-## 📈 Figures
-
 All figures are stored in the `figures/` directory.
 
 They illustrate:
@@ -148,4 +145,4 @@ Pumas Bioequivalence Course
 ---
 
 ## Acknowledgments
-** to PumasAI, Dr. Vijay Ivaturi, Dr. Yoni Nazarathy
+to PumasAI, Dr. Vijay Ivaturi, Dr. Yoni Nazarathy
